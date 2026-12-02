@@ -1,0 +1,22 @@
+# Ukuran maksimal stack Totem of Undying
+max-stack-size: 8
+
+# Maksimal Totem yang boleh dipakai per pemain sebelum reset
+max-uses: 8
+
+# Reset otomatis setiap hari pada jam ini (0-23) di zona waktu di bawah
+reset-hour: 7
+timezone: Asia/Jakarta
+
+messages:
+  used: "&eTotem terpakai: &f%used%&7/&f%max% &ehari ini."
+  limit-reached: "&cKamu sudah memakai &f%max% &cTotem. Totem tidak berfungsi sampai reset jam 07.00 WIB!"
+  reset-broadcast: "&aPenggunaan Totem semua pemain telah di-reset!"
+  reset-player: "&aPenggunaan Totem &f%player% &atelah di-reset."
+  reset-all: "&aPenggunaan Totem semua pemain telah di-reset."
+  reset-notify: "&aPenggunaan Totem kamu telah di-reset oleh admin."
+  check: "&e%player% &7sudah memakai Totem: &f%used%&7/&f%max%"
+  no-permission: "&cKamu tidak punya izin."
+  player-not-found: "&cPemain tidak ditemukan."
+  reloaded: "&aConfig di-reload."
+  usage: "&eGunakan: /westoria <reset <pemain|all> | check [pemain] | reload>"

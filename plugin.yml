@@ -1,0 +1,17 @@
+name: westoria
+version: 1.0.0
+main: id.westoria.Westoria
+api-version: '1.21'
+description: Totem stack 8 dengan batas pemakaian harian
+commands:
+  westoria:
+    description: Perintah utama Westoria
+    usage: /westoria <reset|check|reload>
+    aliases: [wst]
+permissions:
+  westoria.admin:
+    description: Reset penggunaan Totem dan reload config
+    default: op
+  westoria.check:
+    description: Cek penggunaan Totem sendiri
+    default: true
